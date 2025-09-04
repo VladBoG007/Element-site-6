@@ -1,0 +1,28 @@
+@import url('http://fonts.cdnfonts.com/css/segoe-ui-4');
+.sub{
+	padding: 15px;
+	font-size: 25px;
+	border: none;
+	background-color: rgb(59, 212, 161);
+	color: white;
+	border-radius: 10px;
+	cursor: pointer;
+	width: 200px;
+	transition: 1s all;
+
+	font-family: 'Segoe UI', Tahoma, Gevena, Verdana, sans-serif;
+}
+.subAnimation{
+	width: 70px;
+	border-radius: 50%;
+	transiton: 1s all;
+}
+.bi{
+	opacity: 0;
+	transiton: 1s all;
+}
+.biAnim{
+	opacity: 1;
+	color: white;
+	transiton: 1s all;
+}
